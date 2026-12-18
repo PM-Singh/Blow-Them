@@ -1,0 +1,6 @@
+{
+  "name": "Blow Them",
+  "description": "Multiplayer cartoon physics browser game on the Sydney Harbour Bridge where players charge up pressure and blast rivals off the bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
